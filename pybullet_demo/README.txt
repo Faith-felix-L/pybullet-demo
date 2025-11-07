@@ -1,0 +1,1 @@
+python tiny_demo.py --out outputs --frames 8

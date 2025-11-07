@@ -1,0 +1,66 @@
+[
+  {
+    "timestamp": 0.0,
+    "position": [
+      -4.0,
+      0.0,
+      0.5
+    ]
+  },
+  {
+    "timestamp": 0.04,
+    "position": [
+      -2.9333,
+      0.0,
+      0.5
+    ]
+  },
+  {
+    "timestamp": 0.08,
+    "position": [
+      -1.8667,
+      0.0,
+      0.5
+    ]
+  },
+  {
+    "timestamp": 0.12,
+    "position": [
+      -0.8,
+      0.0,
+      0.5
+    ]
+  },
+  {
+    "timestamp": 0.16,
+    "position": [
+      0.2667,
+      0.0,
+      0.5
+    ]
+  },
+  {
+    "timestamp": 0.2,
+    "position": [
+      1.3333,
+      0.0,
+      0.5
+    ]
+  },
+  {
+    "timestamp": 0.24,
+    "position": [
+      2.4,
+      0.0,
+      0.5
+    ]
+  },
+  {
+    "timestamp": 0.28,
+    "position": [
+      3.4667,
+      0.0,
+      0.5
+    ]
+  }
+]
